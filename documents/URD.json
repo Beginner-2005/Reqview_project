@@ -2,17 +2,17 @@
   "id": "URD",
   "guid": "62e9e4b3-d61e-4e21-babc-17eda0625b1b",
   "name": "User Required Document",
-  "lastId": 450,
+  "lastId": 455,
   "createdOn": "2026-11-10T20:52:31.900Z",
   "createdBy": {
     "name": "T00737402",
     "email": "t00737402@mytru.ca",
     "company": "Thompson Rivers University"
   },
-  "lastChangedOn": "2026-12-01T02:36:03.547Z",
+  "lastChangedOn": "2026-12-01T02:40:08.243Z",
   "lastChangedBy": {
-    "name": "T00762405",
-    "email": "t00762405@mytru.ca",
+    "name": "T00737402",
+    "email": "t00737402@mytru.ca",
     "company": "Thompson Rivers University"
   },
   "data": [
@@ -5674,7 +5674,198 @@
             {
               "id": "246",
               "guid": "f7c88321-974a-468e-bd7c-e1eff11c0349",
-              "text": "<p><span>&lt;Specify requirements that are concerned with possible loss, damage, or harm that could result from use of the product. Define any safeguards or actions that must be taken, as well as potentially dangerous actions that must be prevented. Identify any safety certifications, policies, or regulations to which the product must conform.&gt;</span></p>"
+              "text": "<p><span style=\"text-align: start;\">The</span><span style=\"text-align: start;\">&nbsp;</span><span style=\"text-align: start;\">VMS</span><span style=\"text-align: start;\">&nbsp;</span><span style=\"text-align: start;\">shall</span><span style=\"text-align: start;\">&nbsp;</span><span style=\"text-align: start;\">include</span><span style=\"text-align: start;\">&nbsp;</span><span style=\"text-align: start;\">safeguards</span><span style=\"text-align: start;\">&nbsp;</span><span style=\"text-align: start;\">to</span><span style=\"text-align: start;\">&nbsp;</span><span style=\"text-align: start;\">help</span><span style=\"text-align: start;\">&nbsp;</span><span style=\"text-align: start;\">prevent</span><span style=\"text-align: start;\">&nbsp;</span><span style=\"text-align: start;\">situations</span><span style=\"text-align: start;\">&nbsp;</span><span style=\"text-align: start;\">that</span><span style=\"text-align: start;\">&nbsp;</span><span style=\"text-align: start;\">could</span><span style=\"text-align: start;\">&nbsp;</span><span style=\"text-align: start;\">potentially</span><span style=\"text-align: start;\">&nbsp;</span><span style=\"text-align: start;\">cause</span><span style=\"text-align: start;\">&nbsp;</span><span style=\"text-align: start;\">harm</span><span style=\"text-align: start;\">&nbsp;</span><span style=\"text-align: start;\">to</span><span style=\"text-align: start;\">&nbsp;</span><span style=\"text-align: start;\">volunteers,</span><span style=\"text-align: start;\">&nbsp;</span><span style=\"text-align: start;\">students,</span><span style=\"text-align: start;\">&nbsp;</span><span style=\"text-align: start;\">or</span><span style=\"text-align: start;\">&nbsp;</span><span style=\"text-align: start;\">senior</span><span style=\"text-align: start;\">&nbsp;</span><span style=\"text-align: start;\">individuals.</span></p>",
+              "history": [
+                {
+                  "attributesChanged": {
+                    "text": "<p><span>&lt;Specify requirements that are concerned with possible loss, damage, or harm that could result from use of the product. Define any safeguards or actions that must be taken, as well as potentially dangerous actions that must be prevented. Identify any safety certifications, policies, or regulations to which the product must conform.&gt;</span></p>"
+                  },
+                  "changedBy": {
+                    "company": "Thompson Rivers University",
+                    "email": "t00737402@mytru.ca",
+                    "name": "T00737402"
+                  },
+                  "changedOn": "2026-12-01T02:37:17.286Z"
+                }
+              ]
+            },
+            {
+              "id": "451",
+              "guid": "cc46bb91-e8db-42d8-93b4-6e5f0d5dc200",
+              "text": "<ul><li><span style=\"text-align: start;\">The</span><span style=\"text-align: start;\">&nbsp;</span><span style=\"text-align: start;\">system</span><span style=\"text-align: start;\">&nbsp;</span><span style=\"text-align: start;\">shall</span><span style=\"text-align: start;\">&nbsp;</span><span style=\"text-align: start;\">prevent</span><span style=\"text-align: start;\">&nbsp;</span><span style=\"text-align: start;\">volunteers</span><span style=\"text-align: start;\">&nbsp;</span><span style=\"text-align: start;\">from</span><span style=\"text-align: start;\">&nbsp;</span><span style=\"text-align: start;\">being</span><span style=\"text-align: start;\">&nbsp;</span><span style=\"text-align: start;\">assigned</span><span style=\"text-align: start;\">&nbsp;</span><span style=\"text-align: start;\">to</span><span style=\"text-align: start;\">&nbsp;</span><span style=\"text-align: start;\">cases</span><span style=\"text-align: start;\">&nbsp;</span><span style=\"text-align: start;\">unless</span><span style=\"text-align: start;\">&nbsp;</span><span style=\"text-align: start;\">they</span><span style=\"text-align: start;\">&nbsp;</span><span style=\"text-align: start;\">have</span><span style=\"text-align: start;\">&nbsp;</span><span style=\"text-align: start;\">been</span><span style=\"text-align: start;\">&nbsp;</span><span style=\"text-align: start;\">approved</span><span style=\"text-align: start;\">&nbsp;</span><span style=\"text-align: start;\">by</span><span style=\"text-align: start;\">&nbsp;</span><span style=\"text-align: start;\">an</span><span style=\"text-align: start;\">&nbsp;</span><span style=\"text-align: start;\">authorized</span><span style=\"text-align: start;\">&nbsp;</span><span style=\"text-align: start;\">administrator.</span></li></ul>",
+              "history": [
+                {
+                  "affectedNodeId": "245",
+                  "changedBy": {
+                    "company": "Thompson Rivers University",
+                    "email": "t00737402@mytru.ca",
+                    "name": "T00737402"
+                  },
+                  "changedOn": "2026-12-01T02:37:27.745Z",
+                  "docId": "URD",
+                  "structureAction": "Create"
+                },
+                {
+                  "attributesChanged": {
+                    "text": null
+                  },
+                  "changedBy": {
+                    "company": "Thompson Rivers University",
+                    "email": "t00737402@mytru.ca",
+                    "name": "T00737402"
+                  },
+                  "changedOn": "2026-12-01T02:37:27.745Z"
+                }
+              ]
+            },
+            {
+              "id": "452",
+              "guid": "5b21e67b-089a-4018-8033-5a1b1c9a3711",
+              "text": "<ul><li>T<span style=\"text-align: start;\">he</span><span style=\"text-align: start;\">&nbsp;</span><span style=\"text-align: start;\">system</span><span style=\"text-align: start;\">&nbsp;</span><span style=\"text-align: start;\">shall</span><span style=\"text-align: start;\">&nbsp;</span><span style=\"text-align: start;\">ensure</span><span style=\"text-align: start;\">&nbsp;</span><span style=\"text-align: start;\">that</span><span style=\"text-align: start;\">&nbsp;</span><span style=\"text-align: start;\">volunteers</span><span style=\"text-align: start;\">&nbsp;</span><span style=\"text-align: start;\">have</span><span style=\"text-align: start;\">&nbsp;</span><span style=\"text-align: start;\">completed</span><span style=\"text-align: start;\">&nbsp;</span><span style=\"text-align: start;\">all</span><span style=\"text-align: start;\">&nbsp;</span><span style=\"text-align: start;\">required</span><span style=\"text-align: start;\">&nbsp;</span><span style=\"text-align: start;\">background</span><span style=\"text-align: start;\">&nbsp;</span><span style=\"text-align: start;\">checks</span><span style=\"text-align: start;\">&nbsp;</span><span style=\"text-align: start;\">before</span><span style=\"text-align: start;\">&nbsp;</span><span style=\"text-align: start;\">being</span><span style=\"text-align: start;\">&nbsp;</span><span style=\"text-align: start;\">assigned</span><span style=\"text-align: start;\">&nbsp;</span><span style=\"text-align: start;\">to</span><span style=\"text-align: start;\">&nbsp;</span><span style=\"text-align: start;\">senior</span><span style=\"text-align: start;\">&nbsp;</span><span style=\"text-align: start;\">or</span><span style=\"text-align: start;\">&nbsp;</span><span style=\"text-align: start;\">student</span><span style=\"text-align: start;\">&nbsp;</span><span style=\"text-align: start;\">cases.</span></li></ul>",
+              "history": [
+                {
+                  "affectedNodeId": "245",
+                  "changedBy": {
+                    "company": "Thompson Rivers University",
+                    "email": "t00737402@mytru.ca",
+                    "name": "T00737402"
+                  },
+                  "changedOn": "2026-12-01T02:37:36.569Z",
+                  "docId": "URD",
+                  "structureAction": "Create"
+                },
+                {
+                  "attributesChanged": {
+                    "text": null
+                  },
+                  "changedBy": {
+                    "company": "Thompson Rivers University",
+                    "email": "t00737402@mytru.ca",
+                    "name": "T00737402"
+                  },
+                  "changedOn": "2026-12-01T02:37:36.569Z"
+                }
+              ]
+            },
+            {
+              "id": "453",
+              "guid": "2ab3f228-c4f1-4327-94a2-ae240785db80",
+              "text": "<ul><li><span style=\"text-align: start;\">The</span><span style=\"text-align: start;\">&nbsp;</span><span style=\"text-align: start;\">system</span><span style=\"text-align: start;\">&nbsp;</span><span style=\"text-align: start;\">shall</span><span style=\"text-align: start;\">&nbsp;</span><span style=\"text-align: start;\">allow</span><span style=\"text-align: start;\">&nbsp;</span><span style=\"text-align: start;\">administrators</span><span style=\"text-align: start;\">&nbsp;</span><span style=\"text-align: start;\">to</span><span style=\"text-align: start;\">&nbsp;</span><span style=\"text-align: start;\">deactivate</span><span style=\"text-align: start;\">&nbsp;</span><span style=\"text-align: start;\">a</span><span style=\"text-align: start;\">&nbsp;</span><span style=\"text-align: start;\">volunteer's</span><span style=\"text-align: start;\">&nbsp;</span><span style=\"text-align: start;\">assignment</span><span style=\"text-align: start;\">&nbsp;</span><span style=\"text-align: start;\">if</span><span style=\"text-align: start;\">&nbsp;</span><span style=\"text-align: start;\">a</span><span style=\"text-align: start;\">&nbsp;</span><span style=\"text-align: start;\">potential</span><span style=\"text-align: start;\">&nbsp;</span><span style=\"text-align: start;\">safety</span><span style=\"text-align: start;\">&nbsp;</span><span style=\"text-align: start;\">concern</span><span style=\"text-align: start;\">&nbsp;</span><span style=\"text-align: start;\">is</span><span style=\"text-align: start;\">&nbsp;</span><span style=\"text-align: start;\">identified.</span></li></ul>",
+              "history": [
+                {
+                  "affectedNodeId": "245",
+                  "changedBy": {
+                    "company": "Thompson Rivers University",
+                    "email": "t00737402@mytru.ca",
+                    "name": "T00737402"
+                  },
+                  "changedOn": "2026-12-01T02:37:44.904Z",
+                  "docId": "URD",
+                  "structureAction": "Create"
+                },
+                {
+                  "attributesChanged": {
+                    "text": null
+                  },
+                  "changedBy": {
+                    "company": "Thompson Rivers University",
+                    "email": "t00737402@mytru.ca",
+                    "name": "T00737402"
+                  },
+                  "changedOn": "2026-12-01T02:37:44.904Z"
+                }
+              ]
+            },
+            {
+              "id": "454",
+              "guid": "4cd56f17-18b9-4216-99a6-ce0df6bab97b",
+              "text": "<ul><li>The system shall allow administrators to record and review safety related incidents involving volunteers, students, or seniors</li></ul>",
+              "history": [
+                {
+                  "affectedNodeId": "245",
+                  "changedBy": {
+                    "company": "Thompson Rivers University",
+                    "email": "t00737402@mytru.ca",
+                    "name": "T00737402"
+                  },
+                  "changedOn": "2026-12-01T02:37:57.900Z",
+                  "docId": "URD",
+                  "structureAction": "Create"
+                },
+                {
+                  "attributesChanged": {
+                    "text": null
+                  },
+                  "changedBy": {
+                    "company": "Thompson Rivers University",
+                    "email": "t00737402@mytru.ca",
+                    "name": "T00737402"
+                  },
+                  "changedOn": "2026-12-01T02:37:57.900Z"
+                },
+                {
+                  "attributesChanged": {
+                    "text": "<ul><li><span style=\"text-align: start;\">The</span><span style=\"text-align: start;\">&nbsp;</span><span style=\"text-align: start;\">system</span><span style=\"text-align: start;\">&nbsp;</span><span style=\"text-align: start;\">shall</span><span style=\"text-align: start;\">&nbsp;</span><span style=\"text-align: start;\">allow</span><span style=\"text-align: start;\">&nbsp;</span><span style=\"text-align: start;\">administrators</span><span style=\"text-align: start;\">&nbsp;</span><span style=\"text-align: start;\">to</span><span style=\"text-align: start;\">&nbsp;</span><span style=\"text-align: start;\">record</span><span style=\"text-align: start;\">&nbsp;</span><span style=\"text-align: start;\">and</span><span style=\"text-align: start;\">&nbsp;</span><span style=\"text-align: start;\">review</span><span style=\"text-align: start;\">&nbsp;</span><span style=\"text-align: start;\">safety related</span><span style=\"text-align: start;\">&nbsp;</span><span style=\"text-align: start;\">incidents</span><span style=\"text-align: start;\">&nbsp;</span><span style=\"text-align: start;\">involving</span><span style=\"text-align: start;\">&nbsp;</span><span style=\"text-align: start;\">volunteers,</span><span style=\"text-align: start;\">&nbsp;</span><span style=\"text-align: start;\">students,</span><span style=\"text-align: start;\">&nbsp;</span><span style=\"text-align: start;\">or</span><span style=\"text-align: start;\">&nbsp;</span><span style=\"text-align: start;\">senior</span><span style=\"text-align: start;\">&nbsp;</span><span style=\"text-align: start;\">individuals.</span></li></ul>"
+                  },
+                  "changedBy": {
+                    "company": "Thompson Rivers University",
+                    "email": "t00737402@mytru.ca",
+                    "name": "T00737402"
+                  },
+                  "changedOn": "2026-12-01T02:39:50.083Z"
+                },
+                {
+                  "attributesChanged": {
+                    "text": "<p>The system shall allow administrators to record and review safety related incidents involving volunteers, students, or seniors</p>"
+                  },
+                  "changedBy": {
+                    "company": "Thompson Rivers University",
+                    "email": "t00737402@mytru.ca",
+                    "name": "T00737402"
+                  },
+                  "changedOn": "2026-12-01T02:39:52.192Z"
+                }
+              ]
+            },
+            {
+              "id": "455",
+              "guid": "6690a812-e35c-4ff0-9189-b0f4dbb21277",
+              "text": "<ul><li>T<span style=\"text-align: start;\">he</span><span style=\"text-align: start;\">&nbsp;</span><span style=\"text-align: start;\">system</span><span style=\"text-align: start;\">&nbsp;</span><span style=\"text-align: start;\">shall</span><span style=\"text-align: start;\">&nbsp;</span><span style=\"text-align: start;\">notify</span><span style=\"text-align: start;\">&nbsp;</span><span style=\"text-align: start;\">administrators</span><span style=\"text-align: start;\">&nbsp;</span><span style=\"text-align: start;\">when</span><span style=\"text-align: start;\">&nbsp;</span><span style=\"text-align: start;\">a</span><span style=\"text-align: start;\">&nbsp;</span><span style=\"text-align: start;\">safety related</span><span style=\"text-align: start;\">&nbsp;</span><span style=\"text-align: start;\">incident</span><span style=\"text-align: start;\">&nbsp;</span><span style=\"text-align: start;\">is</span><span style=\"text-align: start;\">&nbsp;</span><span style=\"text-align: start;\">reported.</span></li></ul>",
+              "history": [
+                {
+                  "affectedNodeId": "245",
+                  "changedBy": {
+                    "company": "Thompson Rivers University",
+                    "email": "t00737402@mytru.ca",
+                    "name": "T00737402"
+                  },
+                  "changedOn": "2026-12-01T02:40:05.264Z",
+                  "docId": "URD",
+                  "structureAction": "Create"
+                },
+                {
+                  "attributesChanged": {
+                    "text": null
+                  },
+                  "changedBy": {
+                    "company": "Thompson Rivers University",
+                    "email": "t00737402@mytru.ca",
+                    "name": "T00737402"
+                  },
+                  "changedOn": "2026-12-01T02:40:05.264Z"
+                },
+                {
+                  "attributesChanged": {
+                    "text": "<p>T<span style=\"text-align: start;\">he</span><span style=\"text-align: start;\">&nbsp;</span><span style=\"text-align: start;\">system</span><span style=\"text-align: start;\">&nbsp;</span><span style=\"text-align: start;\">shall</span><span style=\"text-align: start;\">&nbsp;</span><span style=\"text-align: start;\">notify</span><span style=\"text-align: start;\">&nbsp;</span><span style=\"text-align: start;\">administrators</span><span style=\"text-align: start;\">&nbsp;</span><span style=\"text-align: start;\">when</span><span style=\"text-align: start;\">&nbsp;</span><span style=\"text-align: start;\">a</span><span style=\"text-align: start;\">&nbsp;</span><span style=\"text-align: start;\">safety related</span><span style=\"text-align: start;\">&nbsp;</span><span style=\"text-align: start;\">incident</span><span style=\"text-align: start;\">&nbsp;</span><span style=\"text-align: start;\">is</span><span style=\"text-align: start;\">&nbsp;</span><span style=\"text-align: start;\">reported.</span></p>"
+                  },
+                  "changedBy": {
+                    "company": "Thompson Rivers University",
+                    "email": "t00737402@mytru.ca",
+                    "name": "T00737402"
+                  },
+                  "changedOn": "2026-12-01T02:40:08.243Z"
+                }
+              ]
             }
           ]
         },
