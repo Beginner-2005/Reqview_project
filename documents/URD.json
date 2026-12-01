@@ -2,17 +2,17 @@
   "id": "URD",
   "guid": "62e9e4b3-d61e-4e21-babc-17eda0625b1b",
   "name": "User Required Document",
-  "lastId": 363,
+  "lastId": 400,
   "createdOn": "2026-11-10T20:52:31.900Z",
   "createdBy": {
     "name": "T00737402",
     "email": "t00737402@mytru.ca",
     "company": "Thompson Rivers University"
   },
-  "lastChangedOn": "2026-12-01T01:11:43.138Z",
+  "lastChangedOn": "2026-12-01T01:53:45.094Z",
   "lastChangedBy": {
-    "name": "T00737402",
-    "email": "t00737402@mytru.ca",
+    "name": "T00758528",
+    "email": "t00758528@mytru.ca",
     "company": "Thompson Rivers University"
   },
   "data": [
@@ -86,9 +86,49 @@
       "text": "<table style=\"text-align: start;\"><tbody><tr><td style=\"vertical-align: top; width: 1.5in;\"><p>Jaydin</p></td><td style=\"vertical-align: top; width: 58.5pt;\"><p>Nov&nbsp;9</p></td><td style=\"vertical-align: top; width: 247.7pt;\"><p>Added part 4</p></td><td style=\"vertical-align: top; width: 1.1in;\"><p>9</p></td></tr></tbody></table>"
     },
     {
+      "id": "400",
+      "guid": "efeb50df-2ca9-46e7-a209-6eda8de06fbc",
+      "text": "<table style=\"text-align: start;\"><tbody><tr><td style=\"vertical-align: top; width: 1.5in;\"><p>Mahdi</p></td><td style=\"vertical-align: top; width: 58.5pt;\"><p>Nov 28</p></td><td style=\"vertical-align: top; width: 247.7pt;\"><p>started to work on part 5 (5.1, &amp; 5.2)</p></td><td style=\"vertical-align: top; width: 1.1in;\"><p>10</p></td></tr></tbody></table>",
+      "history": [
+        {
+          "affectedNodeId": "#",
+          "changedBy": {
+            "company": "Thompson Rivers University",
+            "email": "t00758528@mytru.ca",
+            "name": "T00758528"
+          },
+          "changedOn": "2026-12-01T01:48:54.682Z",
+          "docId": "URD",
+          "structureAction": "Create"
+        },
+        {
+          "attributesChanged": {
+            "text": null
+          },
+          "changedBy": {
+            "company": "Thompson Rivers University",
+            "email": "t00758528@mytru.ca",
+            "name": "T00758528"
+          },
+          "changedOn": "2026-12-01T01:48:54.682Z"
+        },
+        {
+          "attributesChanged": {
+            "text": "<table style=\"text-align: start;\"><tbody><tr><td style=\"vertical-align: top; width: 1.5in;\"><p>Mahdi</p></td><td style=\"vertical-align: top; width: 58.5pt;\"><p>Nov 28</p></td><td style=\"vertical-align: top; width: 247.7pt;\"><p>started to work on part 5</p></td><td style=\"vertical-align: top; width: 1.1in;\"><p>10</p></td></tr></tbody></table>"
+          },
+          "changedBy": {
+            "company": "Thompson Rivers University",
+            "email": "t00758528@mytru.ca",
+            "name": "T00758528"
+          },
+          "changedOn": "2026-12-01T01:52:11.441Z"
+        }
+      ]
+    },
+    {
       "id": "363",
       "guid": "22cc7b3b-d1f2-45f8-98d7-0b21105954a0",
-      "text": "<table style=\"text-align: start;\"><tbody><tr><td style=\"vertical-align: top; width: 1.5in;\"><p>Jaydin</p></td><td style=\"vertical-align: top; width: 58.5pt;\"><p>Nov 30</p></td><td style=\"vertical-align: top; width: 247.7pt;\"><p>Added part 6</p></td><td style=\"vertical-align: top; width: 1.1in;\"><p>10</p></td></tr></tbody></table>",
+      "text": "<table style=\"text-align: start;\"><tbody><tr><td style=\"vertical-align: top; width: 1.5in;\"><p>Jaydin</p></td><td style=\"vertical-align: top; width: 58.5pt;\"><p>Nov 30</p></td><td style=\"vertical-align: top; width: 247.7pt;\"><p>Added part 6</p></td><td style=\"vertical-align: top; width: 1.1in;\"><p>11</p></td></tr></tbody></table>",
       "history": [
         {
           "affectedNodeId": "#",
@@ -122,6 +162,101 @@
             "name": "T00737402"
           },
           "changedOn": "2026-12-01T01:11:43.138Z"
+        },
+        {
+          "attributesChanged": {
+            "text": "<table style=\"text-align: start;\"><tbody><tr><td style=\"vertical-align: top; width: 1.5in;\"><p>Jaydin</p></td><td style=\"vertical-align: top; width: 58.5pt;\"><p>Nov 30</p></td><td style=\"vertical-align: top; width: 247.7pt;\"><p>Added part 6</p></td><td style=\"vertical-align: top; width: 1.1in;\"><p>10</p></td></tr></tbody></table>"
+          },
+          "changedBy": {
+            "company": "Thompson Rivers University",
+            "email": "t00758528@mytru.ca",
+            "name": "T00758528"
+          },
+          "changedOn": "2026-12-01T01:49:41.061Z"
+        }
+      ]
+    },
+    {
+      "id": "399",
+      "guid": "83f96a43-9ee8-41c8-9b4d-63579004cfd6",
+      "text": "<table style=\"text-align: start;\"><tbody><tr><td style=\"vertical-align: top; width: 1.5in;\"><p>Mahdi</p></td><td style=\"vertical-align: top; width: 58.5pt;\"><p>Nov 30</p></td><td style=\"vertical-align: top; width: 247.7pt;\"><p>Did final check on part 5&nbsp;and worked on part 5.3 and 5.4</p></td><td style=\"vertical-align: top; width: 1.1in;\"><p>12</p></td></tr></tbody></table>",
+      "history": [
+        {
+          "affectedNodeId": "#",
+          "changedBy": {
+            "company": "Thompson Rivers University",
+            "email": "t00758528@mytru.ca",
+            "name": "T00758528"
+          },
+          "changedOn": "2026-12-01T01:46:54.269Z",
+          "docId": "URD",
+          "structureAction": "Create"
+        },
+        {
+          "attributesChanged": {
+            "text": null
+          },
+          "changedBy": {
+            "company": "Thompson Rivers University",
+            "email": "t00758528@mytru.ca",
+            "name": "T00758528"
+          },
+          "changedOn": "2026-12-01T01:46:54.269Z"
+        },
+        {
+          "attributesChanged": {
+            "text": "<table style=\"text-align: start;\"><tbody><tr><td style=\"vertical-align: top; width: 1.5in;\"><p>Jaydin</p></td><td style=\"vertical-align: top; width: 58.5pt;\"><p>Nov 30</p></td><td style=\"vertical-align: top; width: 247.7pt;\"><p>Added part 6</p></td><td style=\"vertical-align: top; width: 1.1in;\"><p>10</p></td></tr></tbody></table>"
+          },
+          "changedBy": {
+            "company": "Thompson Rivers University",
+            "email": "t00758528@mytru.ca",
+            "name": "T00758528"
+          },
+          "changedOn": "2026-12-01T01:47:48.240Z"
+        },
+        {
+          "attributesChanged": {
+            "text": "<table style=\"text-align: start;\"><tbody><tr><td style=\"vertical-align: top; width: 1.5in;\"><p>Mahdi</p></td><td style=\"vertical-align: top; width: 58.5pt;\"><p>Nov 30</p></td><td style=\"vertical-align: top; width: 247.7pt;\"><p>started to work on part 5</p></td><td style=\"vertical-align: top; width: 1.1in;\"><p>10</p></td></tr></tbody></table>"
+          },
+          "changedBy": {
+            "company": "Thompson Rivers University",
+            "email": "t00758528@mytru.ca",
+            "name": "T00758528"
+          },
+          "changedOn": "2026-12-01T01:48:14.657Z"
+        },
+        {
+          "attributesChanged": {
+            "text": "<table style=\"text-align: start;\"><tbody><tr><td style=\"vertical-align: top; width: 1.5in;\"><p>Mahdi</p></td><td style=\"vertical-align: top; width: 58.5pt;\"><p>Nov 30</p></td><td style=\"vertical-align: top; width: 247.7pt;\"><p>Did final check on&nbsp;part 5</p></td><td style=\"vertical-align: top; width: 1.1in;\"><p>10</p></td></tr></tbody></table>"
+          },
+          "changedBy": {
+            "company": "Thompson Rivers University",
+            "email": "t00758528@mytru.ca",
+            "name": "T00758528"
+          },
+          "changedOn": "2026-12-01T01:49:46.499Z"
+        },
+        {
+          "attributesChanged": {
+            "text": "<table style=\"text-align: start;\"><tbody><tr><td style=\"vertical-align: top; width: 1.5in;\"><p>Mahdi</p></td><td style=\"vertical-align: top; width: 58.5pt;\"><p>Nov 30</p></td><td style=\"vertical-align: top; width: 247.7pt;\"><p>Did final check on&nbsp;part 5</p></td><td style=\"vertical-align: top; width: 1.1in;\"><p>12</p></td></tr></tbody></table>"
+          },
+          "changedBy": {
+            "company": "Thompson Rivers University",
+            "email": "t00758528@mytru.ca",
+            "name": "T00758528"
+          },
+          "changedOn": "2026-12-01T01:51:06.518Z"
+        },
+        {
+          "attributesChanged": {
+            "text": "<table style=\"text-align: start;\"><tbody><tr><td style=\"vertical-align: top; width: 1.5in;\"><p>Mahdi</p></td><td style=\"vertical-align: top; width: 58.5pt;\"><p>Nov 30</p></td><td style=\"vertical-align: top; width: 247.7pt;\"><p>Did final check on part 5&nbsp;and worked on</p></td><td style=\"vertical-align: top; width: 1.1in;\"><p>12</p></td></tr></tbody></table>"
+          },
+          "changedBy": {
+            "company": "Thompson Rivers University",
+            "email": "t00758528@mytru.ca",
+            "name": "T00758528"
+          },
+          "changedOn": "2026-12-01T01:51:21.553Z"
         }
       ]
     },
@@ -1195,25 +1330,6 @@
                     "name": "T00758528"
                   },
                   "changedOn": "2026-11-11T00:15:55.250Z"
-                }
-              ]
-            },
-            {
-              "id": "182",
-              "guid": "b8bdfb7a-969c-4a23-910c-b9a1865117fa",
-              "deleted": true,
-              "text": "<p><span>&lt;Don’t really say “System Feature 1.” State the feature name in just a few words.&gt;</span></p>",
-              "history": [
-                {
-                  "attributesChanged": {
-                    "deleted": null
-                  },
-                  "changedBy": {
-                    "company": "Thompson Rivers University",
-                    "email": "t00758528@mytru.ca",
-                    "name": "T00758528"
-                  },
-                  "changedOn": "2026-11-11T01:07:03.348Z"
                 }
               ]
             }
@@ -3758,7 +3874,31 @@
         {
           "id": "229",
           "guid": "19e6fb17-1b87-444d-881b-ae5aa77c3e79",
-          "text": "<p>&lt;This section provides information to ensure that the system will communicate properly with users and with external hardware or software elements.&gt;</p>"
+          "text": "<p>This section describes how the Volunteer Management System (VMS) communicates with its users, external software systems, hardware, and communication services. Items marked (Proposed) are recommendations that stakeholders have not yet confirmed. Items marked TBD are still to be determined.</p>",
+          "history": [
+            {
+              "attributesChanged": {
+                "text": "<p>&lt;This section provides information to ensure that the system will communicate properly with users and with external hardware or software elements.&gt;</p>"
+              },
+              "changedBy": {
+                "company": "Thompson Rivers University",
+                "email": "t00758528@mytru.ca",
+                "name": "T00758528"
+              },
+              "changedOn": "2026-12-01T01:13:35.436Z"
+            },
+            {
+              "attributesChanged": {
+                "text": "<p>This section describes how the Volunteer Management System (VMS) communicates with its users, externalsoftware systems, hardware, and communication services. Items marked (Proposed) are recommendations thatstakeholders have not yet confirmed. Items marked TBD are still to be determined.</p>"
+              },
+              "changedBy": {
+                "company": "Thompson Rivers University",
+                "email": "t00758528@mytru.ca",
+                "name": "T00758528"
+              },
+              "changedOn": "2026-12-01T01:27:26.067Z"
+            }
+          ]
         },
         {
           "id": "230",
@@ -3768,7 +3908,423 @@
             {
               "id": "231",
               "guid": "28500b82-aa42-45db-89c8-c064d67384a3",
-              "text": "<p>&lt;Describe the logical characteristics of each interface between the software product and the users. This may include sample screen images, any GUI standards or product family style guides that are to be followed, screen layout constraints, standard buttons and functions (e.g., help) that will appear on every screen, keyboard shortcuts, error message display standards, and so on. Define the software components for which a user interface is needed. Details of the user interface design should be documented in a separate user interface specification.&gt;</p>"
+              "text": "<p>The VMS provides a web based user interface that adapts to the user's role. SPCC employees, volunteer administrators, and volunteers access it directly, and school administrators use it to submit student assistance requests. Senior people and students do not access the system.</p><p><br></p>",
+              "history": [
+                {
+                  "attributesChanged": {
+                    "text": "<p>&lt;Describe the logical characteristics of each interface between the software product and the users. This may include sample screen images, any GUI standards or product family style guides that are to be followed, screen layout constraints, standard buttons and functions (e.g., help) that will appear on every screen, keyboard shortcuts, error message display standards, and so on. Define the software components for which a user interface is needed. Details of the user interface design should be documented in a separate user interface specification.&gt;</p>"
+                  },
+                  "changedBy": {
+                    "company": "Thompson Rivers University",
+                    "email": "t00758528@mytru.ca",
+                    "name": "T00758528"
+                  },
+                  "changedOn": "2026-12-01T01:14:01.796Z"
+                },
+                {
+                  "attributesChanged": {
+                    "text": "<p>The VMS provides a web-based user interface that adapts to the user's role. SPCC employees, volunteeradministrators, and volunteers access it directly, and school administrators use it to submit student assistancerequests. Senior people and students do not access the system.</p><p><br></p>"
+                  },
+                  "changedBy": {
+                    "company": "Thompson Rivers University",
+                    "email": "t00758528@mytru.ca",
+                    "name": "T00758528"
+                  },
+                  "changedOn": "2026-12-01T01:28:02.723Z"
+                }
+              ]
+            },
+            {
+              "id": "364",
+              "guid": "61c1d4d0-604d-452c-9c15-49ed4bc98916",
+              "text": "<p>UI-1: The login page shall collect the user's credentials and display an error message when they are incorrect.(FR-7.1, FR-7.2)</p>",
+              "history": [
+                {
+                  "affectedNodeId": "230",
+                  "changedBy": {
+                    "company": "Thompson Rivers University",
+                    "email": "t00758528@mytru.ca",
+                    "name": "T00758528"
+                  },
+                  "changedOn": "2026-12-01T01:15:21.509Z",
+                  "docId": "URD",
+                  "structureAction": "Create"
+                },
+                {
+                  "attributesChanged": {
+                    "text": null
+                  },
+                  "changedBy": {
+                    "company": "Thompson Rivers University",
+                    "email": "t00758528@mytru.ca",
+                    "name": "T00758528"
+                  },
+                  "changedOn": "2026-12-01T01:15:21.509Z"
+                }
+              ]
+            },
+            {
+              "id": "365",
+              "guid": "753dfa0a-6e12-4ac7-909a-eee15f20822a",
+              "text": "<p>UI-2: After login, the VMS shall display only the menus, functions, and information permitted for the user's role.(FR-7.3)</p>",
+              "history": [
+                {
+                  "affectedNodeId": "230",
+                  "changedBy": {
+                    "company": "Thompson Rivers University",
+                    "email": "t00758528@mytru.ca",
+                    "name": "T00758528"
+                  },
+                  "changedOn": "2026-12-01T01:15:46.038Z",
+                  "docId": "URD",
+                  "structureAction": "Create"
+                },
+                {
+                  "attributesChanged": {
+                    "text": null
+                  },
+                  "changedBy": {
+                    "company": "Thompson Rivers University",
+                    "email": "t00758528@mytru.ca",
+                    "name": "T00758528"
+                  },
+                  "changedOn": "2026-12-01T01:15:46.038Z"
+                }
+              ]
+            },
+            {
+              "id": "366",
+              "guid": "b4d868ca-7508-43d1-8ade-87e5b6c41aad",
+              "text": "<p>UI-3: The volunteer interface shall allow applicants to register, and volunteers to view and update their profilesand availability and to view their assignments. (FR-1.1, FR-1.3, FR-6.1)</p>",
+              "history": [
+                {
+                  "affectedNodeId": "230",
+                  "changedBy": {
+                    "company": "Thompson Rivers University",
+                    "email": "t00758528@mytru.ca",
+                    "name": "T00758528"
+                  },
+                  "changedOn": "2026-12-01T01:18:38.016Z",
+                  "docId": "URD",
+                  "structureAction": "Create"
+                },
+                {
+                  "attributesChanged": {
+                    "text": null
+                  },
+                  "changedBy": {
+                    "company": "Thompson Rivers University",
+                    "email": "t00758528@mytru.ca",
+                    "name": "T00758528"
+                  },
+                  "changedOn": "2026-12-01T01:18:38.016Z"
+                }
+              ]
+            },
+            {
+              "id": "367",
+              "guid": "a3094dbb-a7e3-4304-b406-a2e5347eebfe",
+              "text": "<p>UI-4: The SPCC employee interface shall allow employees to search for, create, and update senior profiles and to manage case status on screens suited to data entry during a telephone call. (FR-3.1 to FR-3.5)</p>",
+              "history": [
+                {
+                  "affectedNodeId": "230",
+                  "changedBy": {
+                    "company": "Thompson Rivers University",
+                    "email": "t00758528@mytru.ca",
+                    "name": "T00758528"
+                  },
+                  "changedOn": "2026-12-01T01:19:38.646Z",
+                  "docId": "URD",
+                  "structureAction": "Create"
+                },
+                {
+                  "attributesChanged": {
+                    "text": null
+                  },
+                  "changedBy": {
+                    "company": "Thompson Rivers University",
+                    "email": "t00758528@mytru.ca",
+                    "name": "T00758528"
+                  },
+                  "changedOn": "2026-12-01T01:19:38.646Z"
+                },
+                {
+                  "attributesChanged": {
+                    "text": "<p>UI-4: The SPCC employee interface shall allow employees to search for, create, and update senior profiles and tomanage case status on screens suited to data entry during a telephone call. (FR-3.1 to FR-3.5)</p>"
+                  },
+                  "changedBy": {
+                    "company": "Thompson Rivers University",
+                    "email": "t00758528@mytru.ca",
+                    "name": "T00758528"
+                  },
+                  "changedOn": "2026-12-01T01:29:01.548Z"
+                }
+              ]
+            },
+            {
+              "id": "368",
+              "guid": "c7d19c3e-b1c8-4645-9f50-35376a712abe",
+              "text": "<p>UI-5: The volunteer administrator interface shall allow administrators to review applications, view backgroundcheck and certificate verification statuses, and approve eligible volunteers. (FR-1.6, FR-2.1 to FR-2.4)</p>",
+              "history": [
+                {
+                  "affectedNodeId": "230",
+                  "changedBy": {
+                    "company": "Thompson Rivers University",
+                    "email": "t00758528@mytru.ca",
+                    "name": "T00758528"
+                  },
+                  "changedOn": "2026-12-01T01:19:48.492Z",
+                  "docId": "URD",
+                  "structureAction": "Create"
+                },
+                {
+                  "attributesChanged": {
+                    "text": null
+                  },
+                  "changedBy": {
+                    "company": "Thompson Rivers University",
+                    "email": "t00758528@mytru.ca",
+                    "name": "T00758528"
+                  },
+                  "changedOn": "2026-12-01T01:19:48.492Z"
+                }
+              ]
+            },
+            {
+              "id": "369",
+              "guid": "d45a070b-d6a4-4205-8cee-f0a8dbf3a675",
+              "text": "<p>UI-6: The assignment screen shall display recommended volunteers with their qualifications, availability,interests, assignment history, and engagement score, and shall require the administrator to confirm each assignment. (FR-4.1 to FR-4.6)</p>",
+              "history": [
+                {
+                  "affectedNodeId": "230",
+                  "changedBy": {
+                    "company": "Thompson Rivers University",
+                    "email": "t00758528@mytru.ca",
+                    "name": "T00758528"
+                  },
+                  "changedOn": "2026-12-01T01:20:01.237Z",
+                  "docId": "URD",
+                  "structureAction": "Create"
+                },
+                {
+                  "attributesChanged": {
+                    "text": null
+                  },
+                  "changedBy": {
+                    "company": "Thompson Rivers University",
+                    "email": "t00758528@mytru.ca",
+                    "name": "T00758528"
+                  },
+                  "changedOn": "2026-12-01T01:20:01.237Z"
+                },
+                {
+                  "attributesChanged": {
+                    "text": "<p>UI-6: The assignment screen shall display recommended volunteers with their qualifications, availability,interests, assignment history, and engagement score, and shall require the administrator to confirm eachassignment. (FR-4.1 to FR-4.6)</p>"
+                  },
+                  "changedBy": {
+                    "company": "Thompson Rivers University",
+                    "email": "t00758528@mytru.ca",
+                    "name": "T00758528"
+                  },
+                  "changedOn": "2026-12-01T01:29:45.627Z"
+                }
+              ]
+            },
+            {
+              "id": "370",
+              "guid": "5a786fcb-8142-49c0-8751-d311743d6093",
+              "text": "<p>UI-7: The reporting screen shall allow administrators to request and view daily reports and seven day forecasts,with possible volunteer shortages clearly identified. (FR-5.3 to FR-5.5)</p>",
+              "history": [
+                {
+                  "affectedNodeId": "230",
+                  "changedBy": {
+                    "company": "Thompson Rivers University",
+                    "email": "t00758528@mytru.ca",
+                    "name": "T00758528"
+                  },
+                  "changedOn": "2026-12-01T01:20:22.455Z",
+                  "docId": "URD",
+                  "structureAction": "Create"
+                },
+                {
+                  "attributesChanged": {
+                    "text": null
+                  },
+                  "changedBy": {
+                    "company": "Thompson Rivers University",
+                    "email": "t00758528@mytru.ca",
+                    "name": "T00758528"
+                  },
+                  "changedOn": "2026-12-01T01:20:22.455Z"
+                },
+                {
+                  "attributesChanged": {
+                    "text": "<p>UI-7: The reporting screen shall allow administrators to request and view daily reports and seven-day forecasts,with possible volunteer shortages clearly identified. (FR-5.3 to FR-5.5)</p>"
+                  },
+                  "changedBy": {
+                    "company": "Thompson Rivers University",
+                    "email": "t00758528@mytru.ca",
+                    "name": "T00758528"
+                  },
+                  "changedOn": "2026-12-01T01:30:06.428Z"
+                }
+              ]
+            },
+            {
+              "id": "371",
+              "guid": "52e8ddd1-8dd7-46a1-b14a-61945af126a5",
+              "text": "<p>UI-8: The school administrator interface should allow school administrators to submit student assistancerequests and view their status. This interface is planned for the student support release. (Proposed)</p>",
+              "history": [
+                {
+                  "affectedNodeId": "230",
+                  "changedBy": {
+                    "company": "Thompson Rivers University",
+                    "email": "t00758528@mytru.ca",
+                    "name": "T00758528"
+                  },
+                  "changedOn": "2026-12-01T01:20:35.840Z",
+                  "docId": "URD",
+                  "structureAction": "Create"
+                },
+                {
+                  "attributesChanged": {
+                    "text": null
+                  },
+                  "changedBy": {
+                    "company": "Thompson Rivers University",
+                    "email": "t00758528@mytru.ca",
+                    "name": "T00758528"
+                  },
+                  "changedOn": "2026-12-01T01:20:35.840Z"
+                }
+              ]
+            },
+            {
+              "id": "372",
+              "guid": "a3cff4f2-ef5d-461e-8a01-36062ba477c3",
+              "text": "<p>UI-9: Forms shall identify required fields. When information is missing or invalid, the VMS shall identify the affected fields and prevent saving. (FR-1.5, FR-3.6)</p>",
+              "history": [
+                {
+                  "affectedNodeId": "230",
+                  "changedBy": {
+                    "company": "Thompson Rivers University",
+                    "email": "t00758528@mytru.ca",
+                    "name": "T00758528"
+                  },
+                  "changedOn": "2026-12-01T01:20:51.014Z",
+                  "docId": "URD",
+                  "structureAction": "Create"
+                },
+                {
+                  "attributesChanged": {
+                    "text": null
+                  },
+                  "changedBy": {
+                    "company": "Thompson Rivers University",
+                    "email": "t00758528@mytru.ca",
+                    "name": "T00758528"
+                  },
+                  "changedOn": "2026-12-01T01:20:51.014Z"
+                },
+                {
+                  "attributesChanged": {
+                    "text": "<p>UI-9: Forms shall identify required fields. When information is missing or invalid, the VMS shall identify theaffected fields and prevent saving. (FR-1.5, FR-3.6)</p>"
+                  },
+                  "changedBy": {
+                    "company": "Thompson Rivers University",
+                    "email": "t00758528@mytru.ca",
+                    "name": "T00758528"
+                  },
+                  "changedOn": "2026-12-01T01:30:39.555Z"
+                }
+              ]
+            },
+            {
+              "id": "373",
+              "guid": "9ae06899-4313-4390-8d60-5faf48195cfa",
+              "text": "<p>UI-10: The interface should keep information already entered when validation or saving fails, so that the usercan correct it and try again. (Proposed)</p>",
+              "history": [
+                {
+                  "affectedNodeId": "230",
+                  "changedBy": {
+                    "company": "Thompson Rivers University",
+                    "email": "t00758528@mytru.ca",
+                    "name": "T00758528"
+                  },
+                  "changedOn": "2026-12-01T01:21:06.758Z",
+                  "docId": "URD",
+                  "structureAction": "Create"
+                },
+                {
+                  "attributesChanged": {
+                    "text": null
+                  },
+                  "changedBy": {
+                    "company": "Thompson Rivers University",
+                    "email": "t00758528@mytru.ca",
+                    "name": "T00758528"
+                  },
+                  "changedOn": "2026-12-01T01:21:06.758Z"
+                }
+              ]
+            },
+            {
+              "id": "374",
+              "guid": "41c3e9a3-4503-4fe3-963c-ed976a1d3688",
+              "text": "<p>UI-11: The interface shall be usable on desktop computers, laptops, tablets, and smartphones through currentversions of Google Chrome, Microsoft Edge, Safari, and Firefox.</p>",
+              "history": [
+                {
+                  "affectedNodeId": "230",
+                  "changedBy": {
+                    "company": "Thompson Rivers University",
+                    "email": "t00758528@mytru.ca",
+                    "name": "T00758528"
+                  },
+                  "changedOn": "2026-12-01T01:21:22.518Z",
+                  "docId": "URD",
+                  "structureAction": "Create"
+                },
+                {
+                  "attributesChanged": {
+                    "text": null
+                  },
+                  "changedBy": {
+                    "company": "Thompson Rivers University",
+                    "email": "t00758528@mytru.ca",
+                    "name": "T00758528"
+                  },
+                  "changedOn": "2026-12-01T01:21:22.518Z"
+                }
+              ]
+            },
+            {
+              "id": "375",
+              "guid": "5ffad8a7-683f-4169-abd4-f837afc76466",
+              "text": "<p>UI-12: Screens should use consistent navigation, button labels, and message placement, and should meet WCAG2.1 Level AA accessibility guidelines. (Proposed)</p>",
+              "history": [
+                {
+                  "affectedNodeId": "230",
+                  "changedBy": {
+                    "company": "Thompson Rivers University",
+                    "email": "t00758528@mytru.ca",
+                    "name": "T00758528"
+                  },
+                  "changedOn": "2026-12-01T01:21:34.543Z",
+                  "docId": "URD",
+                  "structureAction": "Create"
+                },
+                {
+                  "attributesChanged": {
+                    "text": null
+                  },
+                  "changedBy": {
+                    "company": "Thompson Rivers University",
+                    "email": "t00758528@mytru.ca",
+                    "name": "T00758528"
+                  },
+                  "changedOn": "2026-12-01T01:21:34.543Z"
+                }
+              ]
             }
           ]
         },
@@ -3776,11 +4332,375 @@
           "id": "232",
           "guid": "b9df082b-ea55-485c-96d2-b4fcf1bf1b9d",
           "heading": "Software Interfaces",
+          "history": [
+            {
+              "attributesChanged": {
+                "text": null
+              },
+              "changedBy": {
+                "company": "Thompson Rivers University",
+                "email": "t00758528@mytru.ca",
+                "name": "T00758528"
+              },
+              "changedOn": "2026-12-01T01:31:56.949Z"
+            },
+            {
+              "attributesChanged": {
+                "text": "<p>The VMS exchanges data with the following software components. Product names, versions, data formats, and connection methods that have not been selected are marked TBD.</p>"
+              },
+              "changedBy": {
+                "company": "Thompson Rivers University",
+                "email": "t00758528@mytru.ca",
+                "name": "T00758528"
+              },
+              "changedOn": "2026-12-01T01:32:50.744Z"
+            }
+          ],
           "children": [
             {
               "id": "233",
               "guid": "3a04b03f-63c6-44f0-9f8d-1e409f1743ff",
-              "text": "<p>&lt;Describe the connections between this product and other software components (identified by name and version), including other applications, databases, operating systems, tools, libraries, websites, and integrated commercial components. State the purpose, formats, and contents of the messages, data, and control values exchanged between the software components. Specify the mappings of input and output data between the systems and any translations that need to be made for the data to get from one system to the other. Describe the services needed by or from external software components and the nature of the intercomponent communications. Identify data that will be exchanged between or shared across software components. Specify nonfunctional requirements affecting the interface, such as service levels for responses times and frequencies, or security controls and restrictions.&gt;</p>"
+              "text": "<p>The VMS exchanges data with the following software components. Product names, versions, data formats, and connection methods that have not been selected are marked TBD.</p>",
+              "history": [
+                {
+                  "attributesChanged": {
+                    "text": "<p>&lt;Describe the connections between this product and other software components (identified by name and version), including other applications, databases, operating systems, tools, libraries, websites, and integrated commercial components. State the purpose, formats, and contents of the messages, data, and control values exchanged between the software components. Specify the mappings of input and output data between the systems and any translations that need to be made for the data to get from one system to the other. Describe the services needed by or from external software components and the nature of the intercomponent communications. Identify data that will be exchanged between or shared across software components. Specify nonfunctional requirements affecting the interface, such as service levels for responses times and frequencies, or security controls and restrictions.&gt;</p>"
+                  },
+                  "changedBy": {
+                    "company": "Thompson Rivers University",
+                    "email": "t00758528@mytru.ca",
+                    "name": "T00758528"
+                  },
+                  "changedOn": "2026-12-01T01:22:01.328Z"
+                },
+                {
+                  "attributesChanged": {
+                    "text": "<p>The VMS exchanges data with the following software components. Product names, versions, data formats, andconnection methods that have not been selected are marked TBD.</p>"
+                  },
+                  "changedBy": {
+                    "company": "Thompson Rivers University",
+                    "email": "t00758528@mytru.ca",
+                    "name": "T00758528"
+                  },
+                  "changedOn": "2026-12-01T01:31:07.556Z"
+                }
+              ]
+            },
+            {
+              "id": "376",
+              "guid": "7f70e789-fe28-4da8-a396-72906ea7768f",
+              "text": "<p>SI-1: The VMS shall submit background check requests to the government's Background Check System (BCS),including the volunteer information the BCS requires. The required data fields, format, and protocol are TBD.(FR-2.2)</p>",
+              "history": [
+                {
+                  "affectedNodeId": "232",
+                  "changedBy": {
+                    "company": "Thompson Rivers University",
+                    "email": "t00758528@mytru.ca",
+                    "name": "T00758528"
+                  },
+                  "changedOn": "2026-12-01T01:22:23.512Z",
+                  "docId": "URD",
+                  "structureAction": "Create"
+                },
+                {
+                  "attributesChanged": {
+                    "text": null
+                  },
+                  "changedBy": {
+                    "company": "Thompson Rivers University",
+                    "email": "t00758528@mytru.ca",
+                    "name": "T00758528"
+                  },
+                  "changedOn": "2026-12-01T01:22:23.512Z"
+                }
+              ]
+            },
+            {
+              "id": "377",
+              "guid": "47571240-ebd8-4cdf-81e8-9e7e895efc5a",
+              "text": "<p>SI-2: The VMS shall receive background check results from the BCS, match each result to the correct request andvolunteer, and update the check status. (FR-2.3)</p>",
+              "history": [
+                {
+                  "affectedNodeId": "232",
+                  "changedBy": {
+                    "company": "Thompson Rivers University",
+                    "email": "t00758528@mytru.ca",
+                    "name": "T00758528"
+                  },
+                  "changedOn": "2026-12-01T01:22:33.934Z",
+                  "docId": "URD",
+                  "structureAction": "Create"
+                },
+                {
+                  "attributesChanged": {
+                    "text": null
+                  },
+                  "changedBy": {
+                    "company": "Thompson Rivers University",
+                    "email": "t00758528@mytru.ca",
+                    "name": "T00758528"
+                  },
+                  "changedOn": "2026-12-01T01:22:33.934Z"
+                }
+              ]
+            },
+            {
+              "id": "378",
+              "guid": "37af4de8-0060-48bf-8d44-4d30aae38e9a",
+              "text": "<p>SI-3: While a result is outstanding, including outside police working hours, the VMS shall keep the check pendingand prevent approval. (FR-2.4)</p>",
+              "history": [
+                {
+                  "affectedNodeId": "232",
+                  "changedBy": {
+                    "company": "Thompson Rivers University",
+                    "email": "t00758528@mytru.ca",
+                    "name": "T00758528"
+                  },
+                  "changedOn": "2026-12-01T01:22:44.559Z",
+                  "docId": "URD",
+                  "structureAction": "Create"
+                },
+                {
+                  "attributesChanged": {
+                    "text": null
+                  },
+                  "changedBy": {
+                    "company": "Thompson Rivers University",
+                    "email": "t00758528@mytru.ca",
+                    "name": "T00758528"
+                  },
+                  "changedOn": "2026-12-01T01:22:44.559Z"
+                }
+              ]
+            },
+            {
+              "id": "379",
+              "guid": "af351bc3-ab3b-4277-b093-7a49f888d64e",
+              "text": "<p>SI-4: If the BCS is unavailable, the VMS shall notify administrators and retain the request so that it can beprocessed later. (FR-2.5, UC-2)</p>",
+              "history": [
+                {
+                  "affectedNodeId": "232",
+                  "changedBy": {
+                    "company": "Thompson Rivers University",
+                    "email": "t00758528@mytru.ca",
+                    "name": "T00758528"
+                  },
+                  "changedOn": "2026-12-01T01:22:54.342Z",
+                  "docId": "URD",
+                  "structureAction": "Create"
+                },
+                {
+                  "attributesChanged": {
+                    "text": null
+                  },
+                  "changedBy": {
+                    "company": "Thompson Rivers University",
+                    "email": "t00758528@mytru.ca",
+                    "name": "T00758528"
+                  },
+                  "changedOn": "2026-12-01T01:22:54.342Z"
+                }
+              ]
+            },
+            {
+              "id": "380",
+              "guid": "dad3b61a-61c3-424b-9468-85a6caaaf9b7",
+              "text": "<p>SI-5: The VMS shall record the result of educational certificate verification for volunteers who intend to teach.Whether verification is obtained from the Educational Certificate Verification Authority electronically or entered manually is TBD. (FR-1.6, UC-2)</p>",
+              "history": [
+                {
+                  "affectedNodeId": "232",
+                  "changedBy": {
+                    "company": "Thompson Rivers University",
+                    "email": "t00758528@mytru.ca",
+                    "name": "T00758528"
+                  },
+                  "changedOn": "2026-12-01T01:23:05.720Z",
+                  "docId": "URD",
+                  "structureAction": "Create"
+                },
+                {
+                  "attributesChanged": {
+                    "text": null
+                  },
+                  "changedBy": {
+                    "company": "Thompson Rivers University",
+                    "email": "t00758528@mytru.ca",
+                    "name": "T00758528"
+                  },
+                  "changedOn": "2026-12-01T01:23:05.720Z"
+                },
+                {
+                  "attributesChanged": {
+                    "text": "<p>SI-5: The VMS shall record the result of educational certificate verification for volunteers who intend to teach.Whether verification is obtained from the Educational Certificate Verification Authority electronically or enteredmanually is TBD. (FR-1.6, UC-2)</p>"
+                  },
+                  "changedBy": {
+                    "company": "Thompson Rivers University",
+                    "email": "t00758528@mytru.ca",
+                    "name": "T00758528"
+                  },
+                  "changedOn": "2026-12-01T01:38:27.297Z"
+                }
+              ]
+            },
+            {
+              "id": "381",
+              "guid": "356b3b43-2d00-431e-bd13-e4df8692b8fd",
+              "text": "<p>SI-6: The VMS shall use a database to store and retrieve user accounts, volunteer, qualification, availability,background check, beneficiary, support case, assignment, activity, reminder, and school request data. The database product and version are TBD.</p>",
+              "history": [
+                {
+                  "affectedNodeId": "232",
+                  "changedBy": {
+                    "company": "Thompson Rivers University",
+                    "email": "t00758528@mytru.ca",
+                    "name": "T00758528"
+                  },
+                  "changedOn": "2026-12-01T01:23:17.757Z",
+                  "docId": "URD",
+                  "structureAction": "Create"
+                },
+                {
+                  "attributesChanged": {
+                    "text": null
+                  },
+                  "changedBy": {
+                    "company": "Thompson Rivers University",
+                    "email": "t00758528@mytru.ca",
+                    "name": "T00758528"
+                  },
+                  "changedOn": "2026-12-01T01:23:17.757Z"
+                },
+                {
+                  "attributesChanged": {
+                    "text": "<p>SI-6: The VMS shall use a database to store and retrieve user accounts, volunteer, qualification, availability,background check, beneficiary, support case, assignment, activity, reminder, and school request data. Thedatabase product and version are TBD.</p>"
+                  },
+                  "changedBy": {
+                    "company": "Thompson Rivers University",
+                    "email": "t00758528@mytru.ca",
+                    "name": "T00758528"
+                  },
+                  "changedOn": "2026-12-01T01:38:46.808Z"
+                }
+              ]
+            },
+            {
+              "id": "382",
+              "guid": "456611f6-7882-4cea-abf8-c27ea99ac43c",
+              "text": "<p>SI-7: The forecasting component shall read senior case records and volunteer availability and return expected case demand for the next seven days and possible volunteer shortages. (FR-5.1 to FR-5.3)</p>",
+              "history": [
+                {
+                  "affectedNodeId": "232",
+                  "changedBy": {
+                    "company": "Thompson Rivers University",
+                    "email": "t00758528@mytru.ca",
+                    "name": "T00758528"
+                  },
+                  "changedOn": "2026-12-01T01:23:28.485Z",
+                  "docId": "URD",
+                  "structureAction": "Create"
+                },
+                {
+                  "attributesChanged": {
+                    "text": null
+                  },
+                  "changedBy": {
+                    "company": "Thompson Rivers University",
+                    "email": "t00758528@mytru.ca",
+                    "name": "T00758528"
+                  },
+                  "changedOn": "2026-12-01T01:23:28.485Z"
+                },
+                {
+                  "attributesChanged": {
+                    "text": "<p>SI-7: The forecasting component shall read senior case records and volunteer availability and return expectedcase demand for the next seven days and possible volunteer shortages. (FR-5.1 to FR-5.3)</p>"
+                  },
+                  "changedBy": {
+                    "company": "Thompson Rivers University",
+                    "email": "t00758528@mytru.ca",
+                    "name": "T00758528"
+                  },
+                  "changedOn": "2026-12-01T01:39:06.000Z"
+                }
+              ]
+            },
+            {
+              "id": "383",
+              "guid": "eee59fea-b1ef-4647-98af-db89bfdb8462",
+              "text": "<p>SI-8: The VMS shall pass outgoing messages to email and SMS services and record unsuccessful delivery attempts. The service providers are TBD. (FR-6.4, FR-6.5)</p>",
+              "history": [
+                {
+                  "affectedNodeId": "232",
+                  "changedBy": {
+                    "company": "Thompson Rivers University",
+                    "email": "t00758528@mytru.ca",
+                    "name": "T00758528"
+                  },
+                  "changedOn": "2026-12-01T01:23:36.791Z",
+                  "docId": "URD",
+                  "structureAction": "Create"
+                },
+                {
+                  "attributesChanged": {
+                    "text": null
+                  },
+                  "changedBy": {
+                    "company": "Thompson Rivers University",
+                    "email": "t00758528@mytru.ca",
+                    "name": "T00758528"
+                  },
+                  "changedOn": "2026-12-01T01:23:36.791Z"
+                },
+                {
+                  "attributesChanged": {
+                    "text": "<p>SI-8: The VMS shall pass outgoing messages to email and SMS services and record unsuccessful deliveryattempts. The service providers are TBD. (FR-6.4, FR-6.5)</p>"
+                  },
+                  "changedBy": {
+                    "company": "Thompson Rivers University",
+                    "email": "t00758528@mytru.ca",
+                    "name": "T00758528"
+                  },
+                  "changedOn": "2026-12-01T01:39:23.978Z"
+                }
+              ]
+            },
+            {
+              "id": "384",
+              "guid": "d0c49f3d-1359-4cd5-bf39-6057184b4c26",
+              "text": "<p>SI-9: The application shall run on a web server. The server operating system, web server software, and hosting provider are TBD.</p>",
+              "history": [
+                {
+                  "affectedNodeId": "232",
+                  "changedBy": {
+                    "company": "Thompson Rivers University",
+                    "email": "t00758528@mytru.ca",
+                    "name": "T00758528"
+                  },
+                  "changedOn": "2026-12-01T01:23:44.023Z",
+                  "docId": "URD",
+                  "structureAction": "Create"
+                },
+                {
+                  "attributesChanged": {
+                    "text": null
+                  },
+                  "changedBy": {
+                    "company": "Thompson Rivers University",
+                    "email": "t00758528@mytru.ca",
+                    "name": "T00758528"
+                  },
+                  "changedOn": "2026-12-01T01:23:44.023Z"
+                },
+                {
+                  "attributesChanged": {
+                    "text": "<p>SI-9: The application shall run on a web server. The server operating system, web server software, and hostingprovider are TBD.</p>"
+                  },
+                  "changedBy": {
+                    "company": "Thompson Rivers University",
+                    "email": "t00758528@mytru.ca",
+                    "name": "T00758528"
+                  },
+                  "changedOn": "2026-12-01T01:39:41.426Z"
+                }
+              ]
             }
           ]
         },
@@ -3792,7 +4712,136 @@
             {
               "id": "235",
               "guid": "385b9b47-53ca-4f33-abc7-0adbbdf2851f",
-              "text": "<p><span>&lt;Describe the characteristics of each interface between the software and hardware (if any) components of the system. This description might include the supported device types, the data and control interactions between the software and the hardware, and the communication protocols to be used. List the inputs and outputs, their formats, their valid values or ranges, and any timing issues developers need to be aware of. If this information is extensive, consider creating a separate interface specification document.&gt;</span></p>"
+              "text": "<p>The VMS is a web-based application and does not require specialized hardware. It interacts with hardwarethrough the user's web browser and device operating system.</p>",
+              "history": [
+                {
+                  "attributesChanged": {
+                    "text": "<p><span>&lt;Describe the characteristics of each interface between the software and hardware (if any) components of the system. This description might include the supported device types, the data and control interactions between the software and the hardware, and the communication protocols to be used. List the inputs and outputs, their formats, their valid values or ranges, and any timing issues developers need to be aware of. If this information is extensive, consider creating a separate interface specification document.&gt;</span></p>"
+                  },
+                  "changedBy": {
+                    "company": "Thompson Rivers University",
+                    "email": "t00758528@mytru.ca",
+                    "name": "T00758528"
+                  },
+                  "changedOn": "2026-12-01T01:24:02.464Z"
+                }
+              ]
+            },
+            {
+              "id": "385",
+              "guid": "76969644-46e8-4539-89d1-f2197348da9a",
+              "text": "<p>HI-1: The VMS shall support desktop computers, laptops, tablets, and smartphones that have a supported webbrowser and an internet connection.</p>",
+              "history": [
+                {
+                  "affectedNodeId": "234",
+                  "changedBy": {
+                    "company": "Thompson Rivers University",
+                    "email": "t00758528@mytru.ca",
+                    "name": "T00758528"
+                  },
+                  "changedOn": "2026-12-01T01:24:19.335Z",
+                  "docId": "URD",
+                  "structureAction": "Create"
+                },
+                {
+                  "attributesChanged": {
+                    "text": null
+                  },
+                  "changedBy": {
+                    "company": "Thompson Rivers University",
+                    "email": "t00758528@mytru.ca",
+                    "name": "T00758528"
+                  },
+                  "changedOn": "2026-12-01T01:24:19.335Z"
+                }
+              ]
+            },
+            {
+              "id": "386",
+              "guid": "59b43c73-0c18-4124-a7e0-f044538e7d4a",
+              "text": "<p>HI-2: The VMS shall accept input from a keyboard and mouse or trackpad on computers and from a touchscreen on mobile devices.</p>",
+              "history": [
+                {
+                  "affectedNodeId": "234",
+                  "changedBy": {
+                    "company": "Thompson Rivers University",
+                    "email": "t00758528@mytru.ca",
+                    "name": "T00758528"
+                  },
+                  "changedOn": "2026-12-01T01:24:30.263Z",
+                  "docId": "URD",
+                  "structureAction": "Create"
+                },
+                {
+                  "attributesChanged": {
+                    "text": null
+                  },
+                  "changedBy": {
+                    "company": "Thompson Rivers University",
+                    "email": "t00758528@mytru.ca",
+                    "name": "T00758528"
+                  },
+                  "changedOn": "2026-12-01T01:24:30.263Z"
+                }
+              ]
+            },
+            {
+              "id": "387",
+              "guid": "4fe998ac-7179-493d-abaa-0fb72cc0f050",
+              "text": "<p>HI-3: The VMS shall run on server hardware with enough processing and storage capacity for the application andits records. Server specifications are TBD.</p>",
+              "history": [
+                {
+                  "affectedNodeId": "234",
+                  "changedBy": {
+                    "company": "Thompson Rivers University",
+                    "email": "t00758528@mytru.ca",
+                    "name": "T00758528"
+                  },
+                  "changedOn": "2026-12-01T01:24:42.870Z",
+                  "docId": "URD",
+                  "structureAction": "Create"
+                },
+                {
+                  "attributesChanged": {
+                    "text": null
+                  },
+                  "changedBy": {
+                    "company": "Thompson Rivers University",
+                    "email": "t00758528@mytru.ca",
+                    "name": "T00758528"
+                  },
+                  "changedOn": "2026-12-01T01:24:42.870Z"
+                }
+              ]
+            },
+            {
+              "id": "388",
+              "guid": "957ef016-63ee-4254-aab1-49687870bc55",
+              "text": "<p>HI-4: No direct connection between the VMS and telephone equipment is required in the initial release. SPCCemployees receive calls separately and enter the information manually. (Proposed)</p>",
+              "history": [
+                {
+                  "affectedNodeId": "234",
+                  "changedBy": {
+                    "company": "Thompson Rivers University",
+                    "email": "t00758528@mytru.ca",
+                    "name": "T00758528"
+                  },
+                  "changedOn": "2026-12-01T01:24:52.399Z",
+                  "docId": "URD",
+                  "structureAction": "Create"
+                },
+                {
+                  "attributesChanged": {
+                    "text": null
+                  },
+                  "changedBy": {
+                    "company": "Thompson Rivers University",
+                    "email": "t00758528@mytru.ca",
+                    "name": "T00758528"
+                  },
+                  "changedOn": "2026-12-01T01:24:52.399Z"
+                }
+              ]
             }
           ]
         },
@@ -3804,7 +4853,285 @@
             {
               "id": "237",
               "guid": "af408b57-79fd-408d-852d-f177690b7035",
-              "text": "<p>&lt;State the requirements for any communication functions the product will use, including e-mail, Web browser, network protocols, and electronic forms. Define any pertinent message formatting. Specify communication security or encryption issues, data transfer rates, handshaking, and synchronization mechanisms. State any constraints around these interfaces, such as whether e-mail attachments are acceptable or not.&gt;</p>"
+              "text": "<p>The VMS uses internet communication for user access and external services, and sends notifications by email,SMS, and within the application.</p>",
+              "history": [
+                {
+                  "attributesChanged": {
+                    "text": "<p>&lt;State the requirements for any communication functions the product will use, including e-mail, Web browser, network protocols, and electronic forms. Define any pertinent message formatting. Specify communication security or encryption issues, data transfer rates, handshaking, and synchronization mechanisms. State any constraints around these interfaces, such as whether e-mail attachments are acceptable or not.&gt;</p>"
+                  },
+                  "changedBy": {
+                    "company": "Thompson Rivers University",
+                    "email": "t00758528@mytru.ca",
+                    "name": "T00758528"
+                  },
+                  "changedOn": "2026-12-01T01:25:02.304Z"
+                }
+              ]
+            },
+            {
+              "id": "389",
+              "guid": "7768bea4-b330-4c7a-a745-384af51545cd",
+              "text": "<p>CI-1: Users shall access the VMS through a web browser over an internet connection.</p>",
+              "history": [
+                {
+                  "affectedNodeId": "236",
+                  "changedBy": {
+                    "company": "Thompson Rivers University",
+                    "email": "t00758528@mytru.ca",
+                    "name": "T00758528"
+                  },
+                  "changedOn": "2026-12-01T01:25:23.095Z",
+                  "docId": "URD",
+                  "structureAction": "Create"
+                },
+                {
+                  "attributesChanged": {
+                    "text": null
+                  },
+                  "changedBy": {
+                    "company": "Thompson Rivers University",
+                    "email": "t00758528@mytru.ca",
+                    "name": "T00758528"
+                  },
+                  "changedOn": "2026-12-01T01:25:23.095Z"
+                }
+              ]
+            },
+            {
+              "id": "390",
+              "guid": "0dd1241e-5425-4b5a-8600-199999c32c23",
+              "text": "<p>CI-2: All communication between browsers, the VMS, and external services should be encrypted using HTTPS with TLS 1.2 or higher. The BCS connection shall also follow any security requirements set by its operator.(Proposed; FR-7.6)</p>",
+              "history": [
+                {
+                  "affectedNodeId": "236",
+                  "changedBy": {
+                    "company": "Thompson Rivers University",
+                    "email": "t00758528@mytru.ca",
+                    "name": "T00758528"
+                  },
+                  "changedOn": "2026-12-01T01:25:34.975Z",
+                  "docId": "URD",
+                  "structureAction": "Create"
+                },
+                {
+                  "attributesChanged": {
+                    "text": null
+                  },
+                  "changedBy": {
+                    "company": "Thompson Rivers University",
+                    "email": "t00758528@mytru.ca",
+                    "name": "T00758528"
+                  },
+                  "changedOn": "2026-12-01T01:25:34.975Z"
+                },
+                {
+                  "attributesChanged": {
+                    "text": "<p>CI-2: All communication between browsers, the VMS, and external services should be encrypted using HTTPSwith TLS 1.2 or higher. The BCS connection shall also follow any security requirements set by its operator.(Proposed; FR-7.6)</p>"
+                  },
+                  "changedBy": {
+                    "company": "Thompson Rivers University",
+                    "email": "t00758528@mytru.ca",
+                    "name": "T00758528"
+                  },
+                  "changedOn": "2026-12-01T01:40:23.833Z"
+                }
+              ]
+            },
+            {
+              "id": "391",
+              "guid": "5e427955-17f2-4adc-ac2b-cb6d2cdf9719",
+              "text": "<p>CI-3: The VMS shall send volunteers a notification of each new assignment, including the case reference and where to view the details. (FR-6.1)</p>",
+              "history": [
+                {
+                  "affectedNodeId": "236",
+                  "changedBy": {
+                    "company": "Thompson Rivers University",
+                    "email": "t00758528@mytru.ca",
+                    "name": "T00758528"
+                  },
+                  "changedOn": "2026-12-01T01:25:43.879Z",
+                  "docId": "URD",
+                  "structureAction": "Create"
+                },
+                {
+                  "attributesChanged": {
+                    "text": null
+                  },
+                  "changedBy": {
+                    "company": "Thompson Rivers University",
+                    "email": "t00758528@mytru.ca",
+                    "name": "T00758528"
+                  },
+                  "changedOn": "2026-12-01T01:25:43.879Z"
+                },
+                {
+                  "attributesChanged": {
+                    "text": "<p>CI-3: The VMS shall send volunteers a notification of each new assignment, including the case reference andwhere to view the details. (FR-6.1)</p>"
+                  },
+                  "changedBy": {
+                    "company": "Thompson Rivers University",
+                    "email": "t00758528@mytru.ca",
+                    "name": "T00758528"
+                  },
+                  "changedOn": "2026-12-01T01:40:33.337Z"
+                }
+              ]
+            },
+            {
+              "id": "392",
+              "guid": "515316de-f78c-452b-8bd0-f056dd1635bb",
+              "text": "<p>CI-4: The VMS shall alert administrators to possible volunteer shortages and provide daily updates aboutupcoming volunteer requirements. (FR-6.2, FR-6.3)</p>",
+              "history": [
+                {
+                  "affectedNodeId": "236",
+                  "changedBy": {
+                    "company": "Thompson Rivers University",
+                    "email": "t00758528@mytru.ca",
+                    "name": "T00758528"
+                  },
+                  "changedOn": "2026-12-01T01:25:53.712Z",
+                  "docId": "URD",
+                  "structureAction": "Create"
+                },
+                {
+                  "attributesChanged": {
+                    "text": null
+                  },
+                  "changedBy": {
+                    "company": "Thompson Rivers University",
+                    "email": "t00758528@mytru.ca",
+                    "name": "T00758528"
+                  },
+                  "changedOn": "2026-12-01T01:25:53.712Z"
+                }
+              ]
+            },
+            {
+              "id": "393",
+              "guid": "2326b95a-b379-4be9-8a05-d2b47bfcfc0c",
+              "text": "<p>CI-5: The VMS shall support email, SMS, and in-application notifications. (FR-6.4)</p>",
+              "history": [
+                {
+                  "affectedNodeId": "236",
+                  "changedBy": {
+                    "company": "Thompson Rivers University",
+                    "email": "t00758528@mytru.ca",
+                    "name": "T00758528"
+                  },
+                  "changedOn": "2026-12-01T01:26:10.352Z",
+                  "docId": "URD",
+                  "structureAction": "Create"
+                },
+                {
+                  "attributesChanged": {
+                    "text": null
+                  },
+                  "changedBy": {
+                    "company": "Thompson Rivers University",
+                    "email": "t00758528@mytru.ca",
+                    "name": "T00758528"
+                  },
+                  "changedOn": "2026-12-01T01:26:10.352Z"
+                }
+              ]
+            },
+            {
+              "id": "394",
+              "guid": "0499b487-5e37-4b55-8af2-0103b8525559",
+              "text": "<p>CI-6: Email and SMS messages should not contain sensitive senior, student, or background check information.Users should log in to view it. (Proposed; FR-7.6)</p>",
+              "history": [
+                {
+                  "affectedNodeId": "236",
+                  "changedBy": {
+                    "company": "Thompson Rivers University",
+                    "email": "t00758528@mytru.ca",
+                    "name": "T00758528"
+                  },
+                  "changedOn": "2026-12-01T01:26:22.511Z",
+                  "docId": "URD",
+                  "structureAction": "Create"
+                },
+                {
+                  "attributesChanged": {
+                    "text": null
+                  },
+                  "changedBy": {
+                    "company": "Thompson Rivers University",
+                    "email": "t00758528@mytru.ca",
+                    "name": "T00758528"
+                  },
+                  "changedOn": "2026-12-01T01:26:22.511Z"
+                }
+              ]
+            },
+            {
+              "id": "395",
+              "guid": "e55c2c0f-505f-4b10-bd78-49a0586d41a4",
+              "text": "<p>CI-7: The VMS shall record each unsuccessful notification attempt and inform administrators of the delivery problem. (FR-6.5)</p>",
+              "history": [
+                {
+                  "affectedNodeId": "236",
+                  "changedBy": {
+                    "company": "Thompson Rivers University",
+                    "email": "t00758528@mytru.ca",
+                    "name": "T00758528"
+                  },
+                  "changedOn": "2026-12-01T01:26:34.353Z",
+                  "docId": "URD",
+                  "structureAction": "Create"
+                },
+                {
+                  "attributesChanged": {
+                    "text": null
+                  },
+                  "changedBy": {
+                    "company": "Thompson Rivers University",
+                    "email": "t00758528@mytru.ca",
+                    "name": "T00758528"
+                  },
+                  "changedOn": "2026-12-01T01:26:34.353Z"
+                },
+                {
+                  "attributesChanged": {
+                    "text": "<p>CI-7: The VMS shall record each unsuccessful notification attempt and inform administrators of the deliveryproblem. (FR-6.5)</p>"
+                  },
+                  "changedBy": {
+                    "company": "Thompson Rivers University",
+                    "email": "t00758528@mytru.ca",
+                    "name": "T00758528"
+                  },
+                  "changedOn": "2026-12-01T01:40:49.529Z"
+                }
+              ]
+            },
+            {
+              "id": "396",
+              "guid": "01135b9c-661b-486a-83e0-f9d70442165b",
+              "text": "<p>CI-8: Data transfer rates, response time limits, retry intervals, and BCS synchronization frequency are TBD.</p>",
+              "history": [
+                {
+                  "affectedNodeId": "236",
+                  "changedBy": {
+                    "company": "Thompson Rivers University",
+                    "email": "t00758528@mytru.ca",
+                    "name": "T00758528"
+                  },
+                  "changedOn": "2026-12-01T01:26:45.777Z",
+                  "docId": "URD",
+                  "structureAction": "Create"
+                },
+                {
+                  "attributesChanged": {
+                    "text": null
+                  },
+                  "changedBy": {
+                    "company": "Thompson Rivers University",
+                    "email": "t00758528@mytru.ca",
+                    "name": "T00758528"
+                  },
+                  "changedOn": "2026-12-01T01:26:45.777Z"
+                }
+              ]
             }
           ]
         }
@@ -3814,6 +5141,30 @@
       "id": "238",
       "guid": "1d746eac-b15c-48be-9075-b06aeeb5ace5",
       "heading": "Quality Attributes",
+      "history": [
+        {
+          "attributesChanged": {
+            "text": null
+          },
+          "changedBy": {
+            "company": "Thompson Rivers University",
+            "email": "t00758528@mytru.ca",
+            "name": "T00758528"
+          },
+          "changedOn": "2026-12-01T01:42:00.242Z"
+        },
+        {
+          "attributesChanged": {
+            "text": "<p>For yor information Sulav is a slacker</p><p><br></p>"
+          },
+          "changedBy": {
+            "company": "Thompson Rivers University",
+            "email": "t00758528@mytru.ca",
+            "name": "T00758528"
+          },
+          "changedOn": "2026-12-01T01:53:13.451Z"
+        }
+      ],
       "children": [
         {
           "id": "239",
@@ -3852,7 +5203,7 @@
             {
               "id": "348",
               "guid": "ecfedb9d-0874-4f33-96b8-0da3e2f48d00",
-              "text": "<ul><li><span style=\"text-align: start;\">The</span><span style=\"text-align: start;\">&nbsp;</span><span style=\"text-align: start;\">system</span><span style=\"text-align: start;\">&nbsp;</span><span style=\"text-align: start;\">shall</span><span style=\"text-align: start;\">&nbsp;</span><span style=\"text-align: start;\">provide</span><span style=\"text-align: start;\">&nbsp;</span><span style=\"text-align: start;\">an</span><span style=\"text-align: start;\">&nbsp;</span><span style=\"text-align: start;\">intuitive</span><span style=\"text-align: start;\">&nbsp;</span><span style=\"text-align: start;\">and</span><span style=\"text-align: start;\">&nbsp;</span><span style=\"text-align: start;\">easy-to-understand</span><span style=\"text-align: start;\">&nbsp;</span><span style=\"text-align: start;\">user</span><span style=\"text-align: start;\">&nbsp;</span><span style=\"text-align: start;\">interface.</span></li></ul>",
+              "text": "<ul><li><span style=\"text-align: start;\">The</span><span style=\"text-align: start;\">&nbsp;</span><span style=\"text-align: start;\">system</span><span style=\"text-align: start;\">&nbsp;</span><span style=\"text-align: start;\">shall</span><span style=\"text-align: start;\">&nbsp;</span><span style=\"text-align: start;\">provide</span><span style=\"text-align: start;\">&nbsp;</span><span style=\"text-align: start;\">an</span><span style=\"text-align: start;\">&nbsp;</span><span style=\"text-align: start;\">intuitive</span><span style=\"text-align: start;\">&nbsp;</span><span style=\"text-align: start;\">and</span><span style=\"text-align: start;\">&nbsp;</span><span style=\"text-align: start;\">easy to understand</span><span style=\"text-align: start;\">&nbsp;</span><span style=\"text-align: start;\">user</span><span style=\"text-align: start;\">&nbsp;</span><span style=\"text-align: start;\">interface.</span></li></ul>",
               "history": [
                 {
                   "affectedNodeId": "239",
@@ -3886,6 +5237,28 @@
                     "name": "T00737402"
                   },
                   "changedOn": "2026-12-01T01:04:06.881Z"
+                },
+                {
+                  "attributesChanged": {
+                    "text": "<ul><li><span style=\"text-align: start;\">The</span><span style=\"text-align: start;\">&nbsp;</span><span style=\"text-align: start;\">system</span><span style=\"text-align: start;\">&nbsp;</span><span style=\"text-align: start;\">shall</span><span style=\"text-align: start;\">&nbsp;</span><span style=\"text-align: start;\">provide</span><span style=\"text-align: start;\">&nbsp;</span><span style=\"text-align: start;\">an</span><span style=\"text-align: start;\">&nbsp;</span><span style=\"text-align: start;\">intuitive</span><span style=\"text-align: start;\">&nbsp;</span><span style=\"text-align: start;\">and</span><span style=\"text-align: start;\">&nbsp;</span><span style=\"text-align: start;\">easy-to-understand</span><span style=\"text-align: start;\">&nbsp;</span><span style=\"text-align: start;\">user</span><span style=\"text-align: start;\">&nbsp;</span><span style=\"text-align: start;\">interface.</span></li></ul>"
+                  },
+                  "changedBy": {
+                    "company": "Thompson Rivers University",
+                    "email": "t00758528@mytru.ca",
+                    "name": "T00758528"
+                  },
+                  "changedOn": "2026-12-01T01:53:31.292Z"
+                },
+                {
+                  "attributesChanged": {
+                    "text": "<ul><li><span style=\"text-align: start;\">The</span><span style=\"text-align: start;\">&nbsp;</span><span style=\"text-align: start;\">system</span><span style=\"text-align: start;\">&nbsp;</span><span style=\"text-align: start;\">shall</span><span style=\"text-align: start;\">&nbsp;</span><span style=\"text-align: start;\">provide</span><span style=\"text-align: start;\">&nbsp;</span><span style=\"text-align: start;\">an</span><span style=\"text-align: start;\">&nbsp;</span><span style=\"text-align: start;\">intuitive</span><span style=\"text-align: start;\">&nbsp;</span><span style=\"text-align: start;\">and</span><span style=\"text-align: start;\">&nbsp;</span><span style=\"text-align: start;\">easy to-understand</span><span style=\"text-align: start;\">&nbsp;</span><span style=\"text-align: start;\">user</span><span style=\"text-align: start;\">&nbsp;</span><span style=\"text-align: start;\">interface.</span></li></ul>"
+                  },
+                  "changedBy": {
+                    "company": "Thompson Rivers University",
+                    "email": "t00758528@mytru.ca",
+                    "name": "T00758528"
+                  },
+                  "changedOn": "2026-12-01T01:53:45.094Z"
                 }
               ]
             },
