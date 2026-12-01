@@ -2,14 +2,14 @@
   "id": "URD",
   "guid": "62e9e4b3-d61e-4e21-babc-17eda0625b1b",
   "name": "User Required Document",
-  "lastId": 362,
+  "lastId": 363,
   "createdOn": "2026-11-10T20:52:31.900Z",
   "createdBy": {
     "name": "T00737402",
     "email": "t00737402@mytru.ca",
     "company": "Thompson Rivers University"
   },
-  "lastChangedOn": "2026-12-01T01:10:00.476Z",
+  "lastChangedOn": "2026-12-01T01:11:43.138Z",
   "lastChangedBy": {
     "name": "T00737402",
     "email": "t00737402@mytru.ca",
@@ -84,6 +84,46 @@
       "id": "11",
       "guid": "8908e480-9d6d-4b2d-9ca6-c8dd52e8b0c9",
       "text": "<table style=\"text-align: start;\"><tbody><tr><td style=\"vertical-align: top; width: 1.5in;\"><p>Jaydin</p></td><td style=\"vertical-align: top; width: 58.5pt;\"><p>Nov&nbsp;9</p></td><td style=\"vertical-align: top; width: 247.7pt;\"><p>Added part 4</p></td><td style=\"vertical-align: top; width: 1.1in;\"><p>9</p></td></tr></tbody></table>"
+    },
+    {
+      "id": "363",
+      "guid": "22cc7b3b-d1f2-45f8-98d7-0b21105954a0",
+      "text": "<table style=\"text-align: start;\"><tbody><tr><td style=\"vertical-align: top; width: 1.5in;\"><p>Jaydin</p></td><td style=\"vertical-align: top; width: 58.5pt;\"><p>Nov 30</p></td><td style=\"vertical-align: top; width: 247.7pt;\"><p>Added part 6</p></td><td style=\"vertical-align: top; width: 1.1in;\"><p>10</p></td></tr></tbody></table>",
+      "history": [
+        {
+          "affectedNodeId": "#",
+          "changedBy": {
+            "company": "Thompson Rivers University",
+            "email": "t00737402@mytru.ca",
+            "name": "T00737402"
+          },
+          "changedOn": "2026-12-01T01:10:37.621Z",
+          "docId": "URD",
+          "structureAction": "Create"
+        },
+        {
+          "attributesChanged": {
+            "text": null
+          },
+          "changedBy": {
+            "company": "Thompson Rivers University",
+            "email": "t00737402@mytru.ca",
+            "name": "T00737402"
+          },
+          "changedOn": "2026-12-01T01:10:37.621Z"
+        },
+        {
+          "attributesChanged": {
+            "text": "<table style=\"width: 100%;\"><colgroup><col style=\"width: 33.3333%;\"><col style=\"width: 33.3333%;\"><col style=\"width: 33.3333%;\"></colgroup><tbody><tr><td>Jaydin</td><td>Added part 6</td><td>Nov 30</td></tr></tbody></table>"
+          },
+          "changedBy": {
+            "company": "Thompson Rivers University",
+            "email": "t00737402@mytru.ca",
+            "name": "T00737402"
+          },
+          "changedOn": "2026-12-01T01:11:43.138Z"
+        }
+      ]
     },
     {
       "id": "12",
