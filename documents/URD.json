@@ -2,14 +2,14 @@
   "id": "URD",
   "guid": "62e9e4b3-d61e-4e21-babc-17eda0625b1b",
   "name": "User Required Document",
-  "lastId": 444,
+  "lastId": 450,
   "createdOn": "2026-11-10T20:52:31.900Z",
   "createdBy": {
     "name": "T00737402",
     "email": "t00737402@mytru.ca",
     "company": "Thompson Rivers University"
   },
-  "lastChangedOn": "2026-12-01T02:30:33.394Z",
+  "lastChangedOn": "2026-12-01T02:36:03.547Z",
   "lastChangedBy": {
     "name": "T00762405",
     "email": "t00762405@mytru.ca",
@@ -6963,7 +6963,7 @@
         {
           "id": "442",
           "guid": "14add081-b5b5-4d29-9a00-c7b8ec03d24a",
-          "text": "<table><tbody><tr><td><p>Requirement</p></td><td><p>Benefit</p></td><td><p>Penalty</p></td><td><p>Total Value</p></td><td><p>Value %</p></td><td><p>Cost</p></td><td><p>Cost %</p></td><td><p>Risk</p></td><td><p>Risk %</p></td><td><p>Priority</p></td><td><p>Rank</p></td></tr><tr><td><p>Modify volunteer data</p></td><td><p>3</p></td><td><p>5</p></td><td><p>11</p></td><td><p>10.58%</p></td><td><p>1</p></td><td><p>2.94%</p></td><td><p>1</p></td><td><p>3.57%</p></td><td><p>2.238</p></td><td><p>1</p></td></tr><tr><td><p>Assign volunteer</p></td><td><p>9</p></td><td><p>9</p></td><td><p>27</p></td><td><p>25.96%</p></td><td><p>7</p></td><td><p>20.59%</p></td><td><p>1</p></td><td><p>3.57%</p></td><td><p>1.160</p></td><td><p>2</p></td></tr><tr><td><p>Record volunteer progress report</p></td><td><p>7</p></td><td><p>3</p></td><td><p>17</p></td><td><p>16.35%</p></td><td><p>5</p></td><td><p>14.71%</p></td><td><p>3</p></td><td><p>10.71%</p></td><td><p>0.815</p></td><td><p>3</p></td></tr><tr><td><p>Create senior-peer volunteer</p></td><td><p>9</p></td><td><p>9</p></td><td><p>27</p></td><td><p>25.96%</p></td><td><p>7</p></td><td><p>20.59%</p></td><td><p>9</p></td><td><p>32.14%</p></td><td><p>0.708</p></td><td><p>4</p></td></tr><tr><td><p>Generate daily reports</p></td><td><p>5</p></td><td><p>9</p></td><td><p>19</p></td><td><p>18.27%</p></td><td><p>7</p></td><td><p>20.59%</p></td><td><p>5</p></td><td><p>17.86%</p></td><td><p>0.619</p></td><td><p>5</p></td></tr><tr><td><p>Create student-peer volunteer</p></td><td><p>1</p></td><td><p>1</p></td><td><p>3</p></td><td><p>2.88%</p></td><td><p>7</p></td><td><p>20.59%</p></td><td><p>9</p></td><td><p>32.14%</p></td><td><p>0.079</p></td><td><p>6</p></td></tr></tbody></table>",
+          "text": "<table><tbody><tr><td><p>Requirement</p></td><td><p>Benefit</p></td><td><p>Penalty</p></td><td><p>Total Value</p></td><td><p>Value %</p></td><td><p>Cost</p></td><td><p>Cost %</p></td><td><p>Risk</p></td><td><p>Risk %</p></td><td><p>Priority</p></td><td><p>Rank</p></td></tr></tbody></table>",
           "history": [
             {
               "affectedNodeId": "255",
@@ -6986,6 +6986,213 @@
                 "name": "T00762405"
               },
               "changedOn": "2026-12-01T02:29:23.562Z"
+            },
+            {
+              "attributesChanged": {
+                "text": "<table><tbody><tr><td><p>Requirement</p></td><td><p>Benefit</p></td><td><p>Penalty</p></td><td><p>Total Value</p></td><td><p>Value %</p></td><td><p>Cost</p></td><td><p>Cost %</p></td><td><p>Risk</p></td><td><p>Risk %</p></td><td><p>Priority</p></td><td><p>Rank</p></td></tr><tr><td><p>Modify volunteer data</p></td><td><p>3</p></td><td><p>5</p></td><td><p>11</p></td><td><p>10.58%</p></td><td><p>1</p></td><td><p>2.94%</p></td><td><p>1</p></td><td><p>3.57%</p></td><td><p>2.238</p></td><td><p>1</p></td></tr><tr><td><p>Assign volunteer</p></td><td><p>9</p></td><td><p>9</p></td><td><p>27</p></td><td><p>25.96%</p></td><td><p>7</p></td><td><p>20.59%</p></td><td><p>1</p></td><td><p>3.57%</p></td><td><p>1.160</p></td><td><p>2</p></td></tr><tr><td><p>Record volunteer progress report</p></td><td><p>7</p></td><td><p>3</p></td><td><p>17</p></td><td><p>16.35%</p></td><td><p>5</p></td><td><p>14.71%</p></td><td><p>3</p></td><td><p>10.71%</p></td><td><p>0.815</p></td><td><p>3</p></td></tr><tr><td><p>Create senior-peer volunteer</p></td><td><p>9</p></td><td><p>9</p></td><td><p>27</p></td><td><p>25.96%</p></td><td><p>7</p></td><td><p>20.59%</p></td><td><p>9</p></td><td><p>32.14%</p></td><td><p>0.708</p></td><td><p>4</p></td></tr><tr><td><p>Generate daily reports</p></td><td><p>5</p></td><td><p>9</p></td><td><p>19</p></td><td><p>18.27%</p></td><td><p>7</p></td><td><p>20.59%</p></td><td><p>5</p></td><td><p>17.86%</p></td><td><p>0.619</p></td><td><p>5</p></td></tr><tr><td><p>Create student-peer volunteer</p></td><td><p>1</p></td><td><p>1</p></td><td><p>3</p></td><td><p>2.88%</p></td><td><p>7</p></td><td><p>20.59%</p></td><td><p>9</p></td><td><p>32.14%</p></td><td><p>0.079</p></td><td><p>6</p></td></tr></tbody></table>"
+              },
+              "changedBy": {
+                "company": "Thompson Rivers University",
+                "email": "t00762405@mytru.ca",
+                "name": "T00762405"
+              },
+              "changedOn": "2026-12-01T02:36:03.547Z"
+            }
+          ]
+        },
+        {
+          "id": "445",
+          "guid": "53ebf48b-15a9-4358-8d6a-db93bd0857db",
+          "text": "<table><tbody><tr><td><p>Modify volunteer data</p></td><td><p>3</p></td><td><p>5</p></td><td><p>11</p></td><td><p>10.58%</p></td><td><p>1</p></td><td><p>2.94%</p></td><td><p>1</p></td><td><p>3.57%</p></td><td><p>2.238</p></td><td><p>1</p></td></tr></tbody></table>",
+          "history": [
+            {
+              "affectedNodeId": "255",
+              "changedBy": {
+                "company": "Thompson Rivers University",
+                "email": "t00762405@mytru.ca",
+                "name": "T00762405"
+              },
+              "changedOn": "2026-12-01T02:32:56.276Z",
+              "docId": "URD",
+              "structureAction": "Create"
+            },
+            {
+              "attributesChanged": {
+                "text": null
+              },
+              "changedBy": {
+                "company": "Thompson Rivers University",
+                "email": "t00762405@mytru.ca",
+                "name": "T00762405"
+              },
+              "changedOn": "2026-12-01T02:32:56.276Z"
+            }
+          ]
+        },
+        {
+          "id": "446",
+          "guid": "6d4b49e0-7e24-4f9b-898f-0f003ebe2f45",
+          "text": "<table><tbody><tr><td><p>Assign volunteer</p></td><td><p>9</p></td><td><p>9</p></td><td><p>27</p></td><td><p>25.96%</p></td><td><p>7</p></td><td><p>20.59%</p></td><td><p>1</p></td><td><p>3.57%</p></td><td><p>1.160</p></td><td><p>2</p></td></tr></tbody></table>",
+          "history": [
+            {
+              "affectedNodeId": "255",
+              "changedBy": {
+                "company": "Thompson Rivers University",
+                "email": "t00762405@mytru.ca",
+                "name": "T00762405"
+              },
+              "changedOn": "2026-12-01T02:33:44.899Z",
+              "docId": "URD",
+              "structureAction": "Create"
+            },
+            {
+              "attributesChanged": {
+                "text": null
+              },
+              "changedBy": {
+                "company": "Thompson Rivers University",
+                "email": "t00762405@mytru.ca",
+                "name": "T00762405"
+              },
+              "changedOn": "2026-12-01T02:33:44.899Z"
+            }
+          ]
+        },
+        {
+          "id": "447",
+          "guid": "9c63832e-40fd-4d4e-a52f-e9b3167f7602",
+          "text": "<table><tbody><tr><td><p>Record volunteer progress report</p></td><td><p>7</p></td><td><p>3</p></td><td><p>17</p></td><td><p>16.35%</p></td><td><p>5</p></td><td><p>14.71%</p></td><td><p>3</p></td><td><p>10.71%</p></td><td><p>0.815</p></td><td><p>3</p></td></tr></tbody></table>",
+          "history": [
+            {
+              "affectedNodeId": "255",
+              "changedBy": {
+                "company": "Thompson Rivers University",
+                "email": "t00762405@mytru.ca",
+                "name": "T00762405"
+              },
+              "changedOn": "2026-12-01T02:34:01.582Z",
+              "docId": "URD",
+              "structureAction": "Create"
+            },
+            {
+              "attributesChanged": {
+                "text": null
+              },
+              "changedBy": {
+                "company": "Thompson Rivers University",
+                "email": "t00762405@mytru.ca",
+                "name": "T00762405"
+              },
+              "changedOn": "2026-12-01T02:34:01.582Z"
+            },
+            {
+              "affectedNodeId": "446",
+              "changedBy": {
+                "company": "Thompson Rivers University",
+                "email": "t00762405@mytru.ca",
+                "name": "T00762405"
+              },
+              "changedOn": "2026-12-01T02:34:26.001Z",
+              "docId": "URD",
+              "structureAction": "SwapUp"
+            },
+            {
+              "affectedNodeId": "446",
+              "changedBy": {
+                "company": "Thompson Rivers University",
+                "email": "t00762405@mytru.ca",
+                "name": "T00762405"
+              },
+              "changedOn": "2026-12-01T02:34:28.409Z",
+              "docId": "URD",
+              "structureAction": "SwapDown"
+            }
+          ]
+        },
+        {
+          "id": "448",
+          "guid": "db208a87-a4ef-453b-af82-b52b0316c9ee",
+          "text": "<table><tbody><tr><td><p>Create senior-peer volunteer</p></td><td><p>9</p></td><td><p>9</p></td><td><p>27</p></td><td><p>25.96%</p></td><td><p>7</p></td><td><p>20.59%</p></td><td><p>9</p></td><td><p>32.14%</p></td><td><p>0.708</p></td><td><p>4</p></td></tr></tbody></table>",
+          "history": [
+            {
+              "affectedNodeId": "255",
+              "changedBy": {
+                "company": "Thompson Rivers University",
+                "email": "t00762405@mytru.ca",
+                "name": "T00762405"
+              },
+              "changedOn": "2026-12-01T02:34:36.309Z",
+              "docId": "URD",
+              "structureAction": "Create"
+            },
+            {
+              "attributesChanged": {
+                "text": null
+              },
+              "changedBy": {
+                "company": "Thompson Rivers University",
+                "email": "t00762405@mytru.ca",
+                "name": "T00762405"
+              },
+              "changedOn": "2026-12-01T02:34:36.309Z"
+            }
+          ]
+        },
+        {
+          "id": "449",
+          "guid": "d639fbdd-2c78-486d-89b9-7a1354eff9e3",
+          "text": "<table><tbody><tr><td><p>Generate daily reports</p></td><td><p>5</p></td><td><p>9</p></td><td><p>19</p></td><td><p>18.27%</p></td><td><p>7</p></td><td><p>20.59%</p></td><td><p>5</p></td><td><p>17.86%</p></td><td><p>0.619</p></td><td><p>5</p></td></tr></tbody></table>",
+          "history": [
+            {
+              "affectedNodeId": "255",
+              "changedBy": {
+                "company": "Thompson Rivers University",
+                "email": "t00762405@mytru.ca",
+                "name": "T00762405"
+              },
+              "changedOn": "2026-12-01T02:34:54.302Z",
+              "docId": "URD",
+              "structureAction": "Create"
+            },
+            {
+              "attributesChanged": {
+                "text": null
+              },
+              "changedBy": {
+                "company": "Thompson Rivers University",
+                "email": "t00762405@mytru.ca",
+                "name": "T00762405"
+              },
+              "changedOn": "2026-12-01T02:34:54.302Z"
+            }
+          ]
+        },
+        {
+          "id": "450",
+          "guid": "35bc408b-ddc9-45f5-a8d9-58bfdbe4a3df",
+          "text": "<table><tbody><tr><td><p>Create student-peer volunteer</p></td><td><p>1</p></td><td><p>1</p></td><td><p>3</p></td><td><p>2.88%</p></td><td><p>7</p></td><td><p>20.59%</p></td><td><p>9</p></td><td><p>32.14%</p></td><td><p>0.079</p></td><td><p>6</p></td></tr></tbody></table>",
+          "history": [
+            {
+              "affectedNodeId": "255",
+              "changedBy": {
+                "company": "Thompson Rivers University",
+                "email": "t00762405@mytru.ca",
+                "name": "T00762405"
+              },
+              "changedOn": "2026-12-01T02:35:12.477Z",
+              "docId": "URD",
+              "structureAction": "Create"
+            },
+            {
+              "attributesChanged": {
+                "text": null
+              },
+              "changedBy": {
+                "company": "Thompson Rivers University",
+                "email": "t00762405@mytru.ca",
+                "name": "T00762405"
+              },
+              "changedOn": "2026-12-01T02:35:12.477Z"
             }
           ]
         },
