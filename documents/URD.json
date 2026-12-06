@@ -2,17 +2,17 @@
   "id": "URD",
   "guid": "62e9e4b3-d61e-4e21-babc-17eda0625b1b",
   "name": "User Required Document",
-  "lastId": 681,
+  "lastId": 682,
   "createdOn": "2026-11-10T20:52:31.900Z",
   "createdBy": {
     "name": "T00737402",
     "email": "t00737402@mytru.ca",
     "company": "Thompson Rivers University"
   },
-  "lastChangedOn": "2026-12-06T00:10:58.922Z",
+  "lastChangedOn": "2026-12-06T09:04:25.619Z",
   "lastChangedBy": {
-    "name": "T00737402",
-    "email": "t00737402@mytru.ca",
+    "name": "T00758528",
+    "email": "t00758528@mytru.ca",
     "company": "Thompson Rivers University"
   },
   "data": [
@@ -326,6 +326,35 @@
             "name": "T00737402"
           },
           "changedOn": "2026-12-05T23:01:50.152Z"
+        }
+      ]
+    },
+    {
+      "id": "682",
+      "guid": "c9011348-38f2-4d10-9df8-dff762352e16",
+      "text": "<table style=\"text-align: start;\"><tbody><tr><td style=\"vertical-align: top; width: 1.5in;\"><p>Mahdi</p></td><td style=\"vertical-align: top; width: 58.5pt;\"><p>Dec 6</p></td><td style=\"vertical-align: top; width: 247.7pt;\"><p>Added all the necessary Links</p></td><td style=\"vertical-align: top; width: 1.1in;\"><p>15</p></td></tr></tbody></table>",
+      "history": [
+        {
+          "affectedNodeId": "#",
+          "changedBy": {
+            "company": "Thompson Rivers University",
+            "email": "t00758528@mytru.ca",
+            "name": "T00758528"
+          },
+          "changedOn": "2026-12-06T09:04:25.619Z",
+          "docId": "URD",
+          "structureAction": "Create"
+        },
+        {
+          "attributesChanged": {
+            "text": null
+          },
+          "changedBy": {
+            "company": "Thompson Rivers University",
+            "email": "t00758528@mytru.ca",
+            "name": "T00758528"
+          },
+          "changedOn": "2026-12-06T09:04:25.619Z"
         }
       ]
     },
